@@ -45,7 +45,7 @@
 </section>
 <script>
 (function(){
-var id=(document.querySelector("[data-listing-id]")||{getAttribute:function(){return "";}}).getAttribute("data-listing-id")||(location.pathname.split("/listing/")[1]||"").replace(/\/.*$/,"");
+var id=(document.querySelector("[data-listing-id]")||{getAttribute:function(){return "";}}).getAttribute("data-listing-id")||new URLSearchParams(location.search).get("id")||(location.pathname.split("/listing/")[1]||"").replace(/\/.*$/,"");
 var body=document.getElementById("l-body"),h2=document.getElementById("l-h2"),lead=document.getElementById("l-lead"),title=document.getElementById("l-title"),note=document.getElementById("l-note");
 function esc(s){return String(s||"").replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
 fetch("https://mosharkat.pages.dev/api/listings",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){return fetch("/listings.json",{cache:"no-store"}).then(function(r){return r.json();});}).then(function(d){

@@ -34,5 +34,11 @@
 </div>
 </footer>
 
+<script>
+(function(){
+var m=location.pathname.match(/^\/listing\/([^\/]+)\/?$/);
+if(m){location.replace("/listing.html?id="+encodeURIComponent(m[1]));}
+})();
+</script>
 </body>
 </html>
