@@ -1,2 +1,4 @@
 /api/listings  /.netlify/functions/listings  200
 /listing/*  /listing.html  200
+/building /wholesale 301
+/building-lock /wholesale 301
