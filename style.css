@@ -578,3 +578,12 @@ a.land-card:hover { box-shadow: 0 10px 26px rgba(12,27,45,.12); transform: trans
 a.art-card { display: block; padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px; background: #fff; text-decoration: none; color: inherit; }
 a.art-card h3 { margin: 0 0 6px; font-size: 17px; }
 a.art-card p { margin: 0; font-size: 13.5px; color: var(--muted); line-height: 1.8; }
+
+/* photos added 18 Dec */
+.about-split{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}
+.about-split .wide{margin-inline:0}
+.about-photo{margin:0}
+.about-photo img{width:100%;height:auto;display:block;border-radius:18px;object-fit:cover}
+.band-photo{max-width:520px;margin:26px auto 0}
+.band-photo img{width:100%;height:auto;display:block;border-radius:16px}
+@media(max-width:760px){.about-split{grid-template-columns:1fr;gap:18px}.about-photo{max-width:340px;margin:0 auto}.band-photo{max-width:100%}}
