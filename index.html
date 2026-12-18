@@ -131,7 +131,7 @@ if(x.desc)h+='<p class="lc-note">'+esc(x.desc)+'</p>';
 h+='<em class="lc-more">افتح تفاصيل الأرض</em></div>';
 a.innerHTML=h;return a;
 }
-fetch("https://mosharkat.pages.dev/api/listings",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){return fetch("/listings.json",{cache:"no-store"}).then(function(r){return r.json();});}).then(function(d){
+fetch("/api/listings",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){return fetch("/listings.json",{cache:"no-store"}).then(function(r){return r.json();});}).then(function(d){
 var items=(d&&d.items)||[];
 load.hidden=true;
 if(!items.length){empty.hidden=false;demo.hidden=false;demoNote.hidden=false;return;}
