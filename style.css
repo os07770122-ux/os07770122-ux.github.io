@@ -587,3 +587,10 @@ a.art-card p { margin: 0; font-size: 13.5px; color: var(--muted); line-height: 1
 .band-photo{max-width:520px;margin:26px auto 0}
 .band-photo img{width:100%;height:auto;display:block;border-radius:16px}
 @media(max-width:760px){.about-split{grid-template-columns:1fr;gap:18px}.about-photo{max-width:340px;margin:0 auto}.band-photo{max-width:100%}}
+
+.hero-founder .lc-media img{width:100%;height:auto;display:block;aspect-ratio:auto;object-fit:cover}
+.hero-founder .lc-badge{background:#e6d3ab;color:#0c1b2d}
+
+/* founder portrait card: visible on mobile too */
+@media (max-width: 899px){ .hero-founder{display:block;max-width:100%;margin-top:6px} .hero-founder .lc-media img{max-height:520px;object-fit:cover;object-position:50% 20%} }
+@media (min-width: 900px){ .hero-founder .lc-media img{max-height:560px;object-fit:cover;object-position:50% 20%} }
